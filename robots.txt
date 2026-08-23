@@ -1,0 +1,5 @@
+# Replace https://sadhnapathak.com with your real domain once the site is live
+User-agent: *
+Allow: /
+
+Sitemap: https://sadhnapathak.com/sitemap.xml
